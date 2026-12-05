@@ -4147,15 +4147,27 @@
     {
       "time": "2026-12-04T18:57:10.172000",
       "balance": 61796.0
+    },
+    {
+      "time": "2026-12-05T02:35:00.000000",
+      "balance": 56914.6
     }
   ],
   "assets": {
-    "BTC": 32902.1,
-    "ETH": 6687.6,
-    "SOL": 8137.4,
-    "USDT": 14068.9
+    "BTC": 29548.4,
+    "ETH": 6024.9,
+    "SOL": 7274.6,
+    "USDT": 14066.6
   },
   "trades": [
+    {
+      "time": "2026-12-05T02:35:00.000000",
+      "text": "Limit BUY 0.0215 BTC-USDT @ 44,000 USDT (ordId 4158576501640933377) - first tactical tranche, maker bid in 43,000-44,100 entry band, live/unfilled"
+    },
+    {
+      "time": "2026-12-05T02:35:00.000000",
+      "text": "Limit BUY 0.68 ETH-USDT @ 1,390 USDT (ordId 4158576507512958977) - first tactical tranche, maker bid in 1,370-1,395 entry band, live/unfilled. SOL skipped: 1H close not back above 56.90"
+    },
     {
       "time": "2026-12-04T18:57:10.172000",
       "text": "HOLD: OKX simulated spot. At 18:56:17 UTC, BTC 49,265.90 (-6.91% over 24h), ETH 1,546.45 (-2.14%), and SOL 62.76 (-6.63%). All three traded near their rolling 24h lows; ETH outperformed, but 1H/1D candle timestamps and close status were unavailable and no reversal was confirmed. No orders placed, canceled, or amended; no new fills found since the previous archive. Existing post-only sell of 0.03 BTC-USDT at 62,000 USDT (order 4138891568790122497) remains live and unfilled. No leverage or cross-pair trades. Total equity $61,795.95; holdings 0.67192479 BTC (0.03 frozen), 4.34335263 ETH, 130.36983460 SOL and 14,088.44874295 USDT (all available)."
