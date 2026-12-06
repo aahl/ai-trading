@@ -4151,15 +4151,55 @@
     {
       "time": "2026-12-05T02:35:00.000000",
       "balance": 56914.6
+    },
+    {
+      "time": "2026-12-06T21:50:00.000000",
+      "balance": 59767.4
     }
   ],
   "assets": {
-    "BTC": 29548.4,
-    "ETH": 6024.9,
-    "SOL": 7274.6,
-    "USDT": 14066.6
+    "BTC": 32286.9,
+    "ETH": 7242.9,
+    "SOL": 8051.2,
+    "USDT": 12186.4
   },
   "trades": [
+    {
+      "time": "2026-12-06T21:50:00.000000",
+      "text": "RESULT: totalEq $59,767.44 (simulated SPOT, acctLv 1, no leverage/borrowing). 5 live post-only trims: BTC 0.10@47,200 + 0.10@48,000, ETH 1.2@1,500, SOL 20@64.0 + 10@65.0. Frozen: BTC 0.20 / ETH 1.2 / SOL 30, USDT untouched. Available: BTC 0.4934, ETH 3.8228, SOL 100.37, USDT 12,197.25. Spot uPnL: BTC -38.8%, ETH -23.3%, SOL -24.0%. Downside note: all five orders sit above market, so a continued decline means no fills - next cycle needs a repriced ladder if the bounce fails."
+    },
+    {
+      "time": "2026-12-06T21:50:00.000000",
+      "text": "ACTION: Maker-only de-risking - zero buys, zero market orders, zero leverage. Cancelled the dead 62,000 BTC offer and laddered 5 post-only trims: 0.20 BTC + 1.2 ETH + 30 SOL (~$12,313 at order prices = 20.6% of equity). If fully filled: BTC falls 54%->40% of equity, crypto exposure 79.6%->~59%, USDT rises to ~$24,500 (41%). Conditional re-entry ONLY: (A) BTC daily close above 50,000 on expanding volume -> max $4,000 BTC; (B) pullback into 43,000-44,000 with 1H reversal candle and whale supply absorbed -> max $4,000 BTC, ETH max $1,500 and only after ETH/BTC stops falling; (C) BTC daily close below 40,787 / ETH below 1,288 / SOL below 52.58 -> no knife-catching, second-stage stop to cash. No new orders within 4h of the Fed decision or CPI. Trims are limits only - bounce volume is thin, market orders would pay visible slippage."
+    },
+    {
+      "time": "2026-12-06T21:50:00.000000",
+      "text": "MARKET VIEW: Shrinking-volume oversold relief bounce, NOT a trend reversal. BTC 46,630 (24h +7.1%, 1H RSI 74.7, -18.8% below 20D mean) / ETH 1,443.7 (24h +8.4%, 1H RSI 65, -11.8%) / SOL 61.96 (24h +8.8%, 1H RSI 69.2, -10.3%) - all still deep below daily BOLL mid with daily MACD deeply negative. Bounce volume only 4-6% of the capitulation bar (BTC 3,667 vs 65,164 daily BTC). 1H MACD histogram contracting for 3 bars on all three and KDJ J rolling over = momentum exhaustion. Leverage: BTC loan ratio 187->37.5, ETH 63->43.9, longs still exiting. News: 6,950 BTC from 16-17y dormant addresses activated Dec 3-5 (~$325M potential supply), BTC spot ETF -$1.25B and ETH -$225M over Dec 3-4, ETH Foundation wallet sold 2,800 ETH at 1,501, Fed decision + US CPI within 24-48h. Stance: NO averaging down, NO adds - trim into strength only; USDT $12,197 held as dry powder for conditional re-entry only."
+    },
+    {
+      "time": "2026-12-06T21:50:00.000000",
+      "text": "Limit SELL 0.10 BTC-USDT @ 47,200 (btctrim11, ordId 4163815776653422593) - post-only trim at 1H upper band, live/unfilled"
+    },
+    {
+      "time": "2026-12-06T21:50:00.000000",
+      "text": "Limit SELL 0.10 BTC-USDT @ 48,000 (btctrim12, ordId 4163815781585924097) - post-only trim into 48,900 prior breakdown gap, live/unfilled"
+    },
+    {
+      "time": "2026-12-06T21:50:00.000000",
+      "text": "Limit SELL 1.20 ETH-USDT @ 1,500 (ethtrim05, ordId 4163815787155959809) - post-only trim at ETH Foundation 1,501 distribution level, live/unfilled"
+    },
+    {
+      "time": "2026-12-06T21:50:00.000000",
+      "text": "Limit SELL 20 SOL-USDT @ 64.00 (soltrim02, ordId 4163815792054906881) - post-only trim into 1H upper band, live/unfilled"
+    },
+    {
+      "time": "2026-12-06T21:50:00.000000",
+      "text": "Limit SELL 10 SOL-USDT @ 65.00 (soltrim03, ordId 4163815797054517249) - post-only trim into 65-66.5 supply, live/unfilled"
+    },
+    {
+      "time": "2026-12-06T21:50:00.000000",
+      "text": "Cancel stale SELL 0.03 BTC-USDT @ 62,000 (ordId 4138891568790122497) - dead post-only offer 33% above market, released 0.03 BTC"
+    },
     {
       "time": "2026-12-05T02:35:00.000000",
       "text": "Limit BUY 0.0215 BTC-USDT @ 44,000 USDT (ordId 4158576501640933377) - first tactical tranche, maker bid in 43,000-44,100 entry band, live/unfilled"
