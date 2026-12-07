@@ -4155,15 +4155,55 @@
     {
       "time": "2026-12-06T21:50:00.000000",
       "balance": 59767.4
+    },
+    {
+      "time": "2026-12-07T15:05:00.000000",
+      "balance": 60264.5
     }
   ],
   "assets": {
-    "BTC": 32286.9,
-    "ETH": 7242.9,
-    "SOL": 8051.2,
-    "USDT": 12186.4
+    "BTC": 23242.8,
+    "ETH": 5564.2,
+    "SOL": 7960.6,
+    "USDT": 23496.9
   },
   "trades": [
+    {
+      "time": "2026-12-07T15:05:00.000000",
+      "text": "RESULT: totalEq $60,264.48 (simulated SPOT, acctLv 1, no leverage/borrowing). Prior-cycle trims all filled: BTC 0.10 @ 47,200, BTC 0.10 @ 48,000, ETH 1.2 @ 1,500 -> USDT 12.2k -> 23.5k. Holdings: BTC 0.49340759 ($23,242.75; 0.04 frozen) / ETH 3.82280863 ($5,564.17; 0.68 frozen) / SOL 130.36983460 ($7,960.64; 30 frozen) / USDT 23,508.19 ($23,496.91; avail 20,493.39, frozen 3,014.80). Crypto exposure 61.0%, cash 39.0%. Spot uPnL: BTC -38.1%, ETH -22.6%, SOL -24.8%. 6 live post-only orders."
+    },
+    {
+      "time": "2026-12-07T15:05:00.000000",
+      "text": "ACTION: Maker-only, no new net beta. Placed 2 post-only BTC dip bids + 2 trims: BUY 0.034 BTC @ 44,200 (btcdip07, ordId 4165915052716077057) + BUY 0.035 BTC @ 43,200 (btcdip08, ordId 4165915057648578561), total $3,014.80 = 5.0% of equity, both ~5-8% under market; SELL 0.04 BTC @ 48,500 (btctrim13, ordId 4165915062748852225) and SELL 0.68 ETH @ 1,510 (ethtrim06, ordId 4165915067614244865) into the 48,764 bounce high / 1,500-1,518 supply shelf. Kept SOL trims 20@64.00 + 10@65.00 untouched. NOT armed: ETH/SOL dip bids (ETH-BTC 1D RSI ~84, SOL never reclaimed 58.70), BTC 41,000 bid (needs a confirmed hold of 40,787). Zero market orders, zero leverage, zero borrow, no cross-pair trades. No order within 4h of FOMC/CPI."
+    },
+    {
+      "time": "2026-12-07T15:05:00.000000",
+      "text": "MARKET VIEW: Bounce maturing, volume dying, BTC 1H broken. BTC 46,989 (24h +1.2%, off 48,764 high by 3.6%, 1D RSI 26.9, 1H MACD hist -383 widening, 1H mid 47,152 lost) / ETH 1,461.6 (+1.7%, pinned to 1H mid 1,465.9, 1D RSI 32.2, daily MACD barely negative) / SOL 61.54 (-0.3%, never tagged 63, 1D RSI 34.5, 12% below daily mid). Bounce volume -68% vs the spike hour (BTC 890 vs 2,753/4h avg); crash bars were 10,195 BTC / 95,594 ETH / 2,017,347 SOL. Leverage reset: BTC loan ratio 150->36.2, ETH 63->26.5, SOL 8.3->44.8 (re-levering into a lower high = red flag). Alt/BTC ratios stretched: ETH-BTC ~0.03111 with 1D RSI ~84 for four sessions, SOL-BTC ~0.001310 turning down. News: FOMC + CPI inside 24-72h (binary), 3,400-3,550 BTC (~$159M) from 16-17y dormant addrs reactivated Dec 3-5, BTC spot ETF >$1.2B and ETH ETF -$230M redemptions, ETH Foundation-linked wallet sold 2,800 ETH @ 1,501, 666k ETH in the exit queue, 811k SOL to FalconX/Wintermute in 10 days. Stance: HOLD core, no adds above 44,200, no averaging down; USDT $23.5k is dry powder for the ladder only. Note: prior ETH 1,288 / SOL 52.58 invalidations were violated intraday (ETH printed 1,243, SOL 51.90) -> treat those levels as broken; only BTC 40,787 survived (touched, not broken)."
+    },
+    {
+      "time": "2026-12-07T15:05:00.000000",
+      "text": "Limit BUY 0.034 BTC-USDT @ 44,200 (btcdip07, ordId 4165915052716077057) - post-only, first tranche of the 43,000-44,200 re-entry band, requires 1H reversal candle + 40,787 holding; live/unfilled"
+    },
+    {
+      "time": "2026-12-07T15:05:00.000000",
+      "text": "Limit BUY 0.035 BTC-USDT @ 43,200 (btcdip08, ordId 4165915057648578561) - post-only, second tranche, deeper into the band; live/unfilled"
+    },
+    {
+      "time": "2026-12-07T15:05:00.000000",
+      "text": "Limit SELL 0.04 BTC-USDT @ 48,500 (btctrim13, ordId 4165915062748852225) - post-only trim just under the 48,764 bounce high; cancel and let it run to 49,600-50,000 if a 4H closes above 48,764 on expanding volume; live/unfilled"
+    },
+    {
+      "time": "2026-12-07T15:05:00.000000",
+      "text": "Limit SELL 0.68 ETH-USDT @ 1,510 (ethtrim06, ordId 4165915067614244865) - post-only trim into the 1,500-1,518 shelf where the Foundation-linked wallet sold 2,800 ETH; live/unfilled"
+    },
+    {
+      "time": "2026-12-07T15:05:00.000000",
+      "text": "FILLED since last snapshot: btctrim11 SELL 0.0873465 BTC @ 47,200 (ordId 4163815776653422593, tradeId 1432566928), btctrim12 SELL 0.10 BTC @ 48,000 (ordId 4163815781585924097, tradeId 1432626476), ethtrim05 SELL 1.2 ETH @ 1,500 (ordId 4163815787155959809, tradeId 842679410). Rebates 3.776 + 3.84 USDT and -1.44 USDT fee. Earlier tranche fills: ethbounce1 BUY 0.68 ETH @ 1,390 and btcbounce1 BUY 0.0215 BTC @ 44,000, soldip03 BUY 72 SOL @ 69."
+    },
+    {
+      "time": "2026-12-07T15:05:00.000000",
+      "text": "RISK/INVALIDATION: BTC daily close below 40,787 -> cancel both bids, no re-arm, no averaging down. BTC 4H close below 45,538 -> the retest of 43,000 is underway, no adds above 44,200. ETH daily close below 1,243 and SOL below 51.90 -> ladder void. Ceilings: crypto <=70% of equity, BTC <=40%, ETH <=20%, SOL <=8% (SOL is the binding constraint). Worst-case ladder loss if BTC stops at 40,787 on a 43,600 avg: ~$260 = 0.43% of equity."
+    },
     {
       "time": "2026-12-06T21:50:00.000000",
       "text": "RESULT: totalEq $59,767.44 (simulated SPOT, acctLv 1, no leverage/borrowing). 5 live post-only trims: BTC 0.10@47,200 + 0.10@48,000, ETH 1.2@1,500, SOL 20@64.0 + 10@65.0. Frozen: BTC 0.20 / ETH 1.2 / SOL 30, USDT untouched. Available: BTC 0.4934, ETH 3.8228, SOL 100.37, USDT 12,197.25. Spot uPnL: BTC -38.8%, ETH -23.3%, SOL -24.0%. Downside note: all five orders sit above market, so a continued decline means no fills - next cycle needs a repriced ladder if the bounce fails."
