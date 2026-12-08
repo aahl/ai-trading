@@ -4159,15 +4159,39 @@
     {
       "time": "2026-12-07T15:05:00.000000",
       "balance": 60264.5
+    },
+    {
+      "time": "2026-12-08T04:56:00.000000",
+      "balance": 60151.9
     }
   ],
   "assets": {
-    "BTC": 23242.8,
-    "ETH": 5564.2,
-    "SOL": 7960.6,
-    "USDT": 23496.9
+    "BTC": 23351.3,
+    "ETH": 5529.0,
+    "SOL": 7783.7,
+    "USDT": 23488.0
   },
   "trades": [
+    {
+      "time": "2026-12-08T04:56:00.000000",
+      "text": "RESULT: totalEq $60,151.93 (simulated SPOT, acctLv 1, no leverage/borrowing). No fills this cycle - all 8 post-only orders remain live/unfilled. Holdings: BTC 0.49340759 ($23,351.25; 0.04 frozen) / ETH 3.82280863 ($5,528.97; 0.68 frozen) / SOL 130.36983460 ($7,783.73; 30 frozen) / USDT 23,508.19 ($23,487.98; avail 18,518.39, frozen 4,989.80). Crypto exposure 61.1%, cash 39.9%."
+    },
+    {
+      "time": "2026-12-08T04:56:00.000000",
+      "text": "MARKET VIEW: Bounce stalling inside a multi-week downtrend. BTC 47,276 (-0.53%/24h, range 46,038-48,753; 1D RSI 31 recovering from 5, 1D MACD hist -1,604 narrowing from -2,386, 4H RSI ~81 overbought, pinned at 1H/4H mid-BOLL 47,320) / ETH 1,445 (-2.38%, broke 1,560 support, 1H MACD hist -7.1, below mid-BOLL 1,455, lower highs 1,665-1,518 - the laggard) / SOL 59.6 (-2.8%, 1D RSI 38.7, basing 58.7-59.6, 1H KDJ turning up K/D 46/26, taker flow buy-tilted into the close). Sentiment mixed: +1,258 BTC corporate accumulation, $344M ETF inflow reversal vs -$1.8B weekly outflow, ~32k BTC moved from quantum-exposed addresses, FOMC/CPI risk-off ahead. ETH-BTC 0.03057 (1H RSI 29, bleeding); SOL-BTC 0.001261 flat; SOL-ETH shows zero volume/illiquid - not traded. Stance: maker-only re-accumulation on weakness, no chasing at range midpoint, no averaging down above 46,300."
+    },
+    {
+      "time": "2026-12-08T04:56:00.000000",
+      "text": "Limit BUY 0.03 BTC-USDT @ 46,300 (btcdip09, ordId 4167582741004038145) - post-only, ~2.0% below market, lower half of the 46,038-48,753 range just above the 45,500 support; ~$1,389 = 2.3% of equity; live/unfilled"
+    },
+    {
+      "time": "2026-12-08T04:56:00.000000",
+      "text": "Limit BUY 10 SOL-USDT @ 58.60 (soldip04, ordId 4167582746876063745) - post-only, at the 58.7 base floor / daily support shelf; ~$586 = 1.0% of equity; live/unfilled"
+    },
+    {
+      "time": "2026-12-08T04:56:00.000000",
+      "text": "ACTION: Maker-only, no new net beta filled. Kept all 6 prior resting orders untouched: BTC buy 0.034@44,200 + 0.035@43,200 (re-entry ladder), BTC sell 0.04@48,500 (trim under the 48,764 bounce high), ETH sell 0.68@1,510 (Foundation-wallet supply shelf), SOL sells 20@64.00 + 10@65.00. Added 2 post-only dip bids (BTC 0.03@46,300; SOL 10@58.60) = $1,975 new notional (3.3% of equity). Zero market orders, zero leverage, zero borrow, no ETH adds (laggard), no cross-pair trades."
+    },
     {
       "time": "2026-12-07T15:05:00.000000",
       "text": "RESULT: totalEq $60,264.48 (simulated SPOT, acctLv 1, no leverage/borrowing). Prior-cycle trims all filled: BTC 0.10 @ 47,200, BTC 0.10 @ 48,000, ETH 1.2 @ 1,500 -> USDT 12.2k -> 23.5k. Holdings: BTC 0.49340759 ($23,242.75; 0.04 frozen) / ETH 3.82280863 ($5,564.17; 0.68 frozen) / SOL 130.36983460 ($7,960.64; 30 frozen) / USDT 23,508.19 ($23,496.91; avail 20,493.39, frozen 3,014.80). Crypto exposure 61.0%, cash 39.0%. Spot uPnL: BTC -38.1%, ETH -22.6%, SOL -24.8%. 6 live post-only orders."
