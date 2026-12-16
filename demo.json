@@ -4179,15 +4179,51 @@
     {
       "time": "2026-12-16T02:15:00Z",
       "balance": 58228.1
+    },
+    {
+      "time": "2026-12-16T15:27:53Z",
+      "balance": 57059.5
     }
   ],
   "assets": {
-    "BTC": 23046.4,
-    "ETH": 4904.5,
-    "SOL": 5798.4,
-    "USDT": 24478.8
+    "BTC": 22221.4,
+    "ETH": 3880.4,
+    "SOL": 5699.2,
+    "USDT": 25258.5
   },
   "trades": [
+    {
+      "time": "2026-12-16T15:27:53Z",
+      "text": "FILLED: BUY 0.40 ETH-USDT @ 1,364 (ethbuy1216b, ordId 4190438345951162369), post-only limit from prior cycle filled, fee 0.00032 ETH - second tranche of ETH dip-buy ladder"
+    },
+    {
+      "time": "2026-12-16T15:27:53Z",
+      "text": "STOP-LOSS SELL 1.00 ETH-USDT market @ 1,322.32 avg (ethsl1216a, ordId 4192032040307666945, tradeId 844694657), fee 1.322 USDT, proceeds ~1,321 USDT - 1,335 stop level broken; ETH weakest of the three (ETH/BTC 0.0307), 1.44M ETH withdrawal queue + Aave liquidation risk + mainnet fee revenue -79%"
+    },
+    {
+      "time": "2026-12-16T15:27:53Z",
+      "text": "ORDER: Limit SELL 0.5 ETH-USDT @ 1,380 (ethreb1216a, ordId 4192032454872674305), post-only, trim into 1,375-1,395 bounce zone; freezes 0.5 ETH; live/unfilled"
+    },
+    {
+      "time": "2026-12-16T15:27:53Z",
+      "text": "ORDER: Kept post-only SELL 12 SOL-USDT @ 56.50 (soltrim1216a, ordId 4190438352125177857) live - sits at the 99-day EMA 56.60 resistance band; HOLD"
+    },
+    {
+      "time": "2026-12-16T15:27:53Z",
+      "text": "No BTC trade: BTC $43,153 broke 44,000 support; 4H RSI ~26 oversold at 1H BOLL lower 43,139 - HOLD, no adds, no market sell into the lower band"
+    },
+    {
+      "time": "2026-12-16T15:27:53Z",
+      "text": "ACTION: Risk-reducing session, spot only, zero leverage, no borrow, no cross-pair trades. ETH stop-loss executed 1.0 ETH @ 1,322.32 (~$1,321 = 2.3% of equity); ETH trim 0.5 @ 1,380 resting; remaining ETH 2.94 (incl. 0.5 frozen). SOL trim 12 @ 56.50 unchanged; BTC HOLD. Cash (USDT) raised to ~$25,258 = 44.3% of equity"
+    },
+    {
+      "time": "2026-12-16T15:27:53Z",
+      "text": "MARKET VIEW: RISK-OFF / capitulation continuation, extreme fear. BTC ~$43,153 (-3.5% since 02:15; 1D RSI 28.5, 4H RSI 26, 1H RSI 33; support 43,112/42,000/40,787, resistance 44,396/45,070-45,900; 1D loan ratio ~8.9 extreme low). ETH ~$1,327 (-4.2%; 4H RSI 24, below daily BOLL lower 1,271 support family 1,271/1,243, resistance 1,380/1,420; ETH/BTC 0.0307 weakest). SOL ~$54.42 (-3.7%; 4H MACD hist turning +0.03 relative resilience; support 53.0-53.5/51.90, resistance 56.50/57.9). News: BTC spot ETF -$539.8M Dec 14-15, 23.1k dormant BTC moved, ETH 1.44M withdrawal queue, SOL 1.17M institutional deposits. Plan: protect capital, keep cash >44%, no knife-catching; BTC conditional trim on 4H close below 42,650 or bounce to 44,400-45,000; SOL cut on 4H close below 53.40"
+    },
+    {
+      "time": "2026-12-16T15:27:53Z",
+      "text": "RESULT: totalEq $57,059.52 (simulated SPOT, acctLv 1, no leverage/borrowing). Holdings: BTC 0.51735639 ($22,221.44) / ETH 2.94208863 ($3,880.38; 0.5 frozen) / SOL 105.36183460 ($5,699.23; 12 frozen) / USDT 25,288.81 ($25,258.47; avail 25,288.81). Crypto exposure ~55.7%, cash ~44.3%. 2 live post-only sells: ETH 0.5@1,380, SOL 12@56.50."
+    },
     {
       "time": "2026-12-16T02:15:00Z",
       "text": "FILLED: BUY 0.40 ETH-USDT @ 1,385.34 (ethbuy1216a, ordId 4190438339911364609), spent 554.13 USDT + 0.0004 ETH fee - light long entry in the 1,360-1,385 buy zone; ETH is the strongest of the three (daily MACD hist turned positive, holding above 61.8% retracement 1,378, ETH/BTC 0.0311)"
