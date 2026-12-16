@@ -4175,15 +4175,47 @@
     {
       "time": "2026-12-12T09:23:24Z",
       "balance": 60235.7
+    },
+    {
+      "time": "2026-12-16T02:15:00Z",
+      "balance": 58228.1
     }
   ],
   "assets": {
-    "BTC": 23007.3,
-    "ETH": 4597.2,
-    "SOL": 6078.2,
-    "USDT": 26553.1
+    "BTC": 23046.4,
+    "ETH": 4904.5,
+    "SOL": 5798.4,
+    "USDT": 24478.8
   },
   "trades": [
+    {
+      "time": "2026-12-16T02:15:00Z",
+      "text": "FILLED: BUY 0.40 ETH-USDT @ 1,385.34 (ethbuy1216a, ordId 4190438339911364609), spent 554.13 USDT + 0.0004 ETH fee - light long entry in the 1,360-1,385 buy zone; ETH is the strongest of the three (daily MACD hist turned positive, holding above 61.8% retracement 1,378, ETH/BTC 0.0311)"
+    },
+    {
+      "time": "2026-12-16T02:15:00Z",
+      "text": "ORDER: Limit BUY 0.40 ETH-USDT @ 1,364 (ethbuy1216b, ordId 4190438345951162369), post-only, second tranche of the ETH dip-buy ladder, freezes 545.60 USDT; live/unfilled"
+    },
+    {
+      "time": "2026-12-16T02:15:00Z",
+      "text": "ORDER: Limit SELL 12 SOL-USDT @ 56.50 (soltrim1216a, ordId 4190438352125177857), post-only, trims 11.4% of the 105.36 SOL position into the 56.50-57.70 resistance band; freezes 12 SOL; live/unfilled. SOL rated weakest (conf 45), protocol exploit headline, below EMA25/EMA99"
+    },
+    {
+      "time": "2026-12-16T02:15:00Z",
+      "text": "CANCEL: Cancelled stale post-only BUY 0.035 BTC-USDT @ 43,200 (btcdip08, ordId 4165915057648578561) - placed Dec 8 below the 43,678-46,200 range floor, freeing 1,512 USDT"
+    },
+    {
+      "time": "2026-12-16T02:15:00Z",
+      "text": "No BTC trade: BTC $44,692 mid-box between 44,130 support and 46,200 resistance, 4H RSI 27.7 oversold but daily trend still bearish - HOLD, no chase, no adds"
+    },
+    {
+      "time": "2026-12-16T02:15:00Z",
+      "text": "ACTION: ETH light BUY executed (0.40 filled @ 1,385.34, ~$554 = 2.3% of equity; second tranche 0.40 @ 1,364 resting, total planned $1,100 = 4.7% of USDT). Maker-only, spot only, zero leverage, no borrow, no cross-pair trades. ETH stop-loss reference 1,335, TP1 1,425 / TP2 1,460. SOL trim 12 @ 56.50; BTC HOLD. Note: legacy crypto exposure (BTC $23.0k, ETH $4.9k, SOL $5.8k) far exceeds fresh-position guideline of <=10% USDT; no new BTC/SOL exposure added"
+    },
+    {
+      "time": "2026-12-16T02:15:00Z",
+      "text": "RESULT: totalEq $58,228.10 (simulated SPOT, acctLv 1, no leverage/borrowing). Holdings: BTC 0.51735639 ($23,046.42) / ETH 3.54240863 ($4,904.46) / SOL 105.36183460 ($5,798.38; 12 frozen) / USDT 24,513.41 ($24,478.85; avail 23,967.81, frozen 545.60). Crypto exposure ~58.9%, cash ~41.1%. 2 live post-only orders: ETH buy 0.40@1,364, SOL sell 12@56.50."
+    },
     {
       "time": "2026-12-08T04:56:00.000000",
       "text": "RESULT: totalEq $60,151.93 (simulated SPOT, acctLv 1, no leverage/borrowing). No fills this cycle - all 8 post-only orders remain live/unfilled. Holdings: BTC 0.49340759 ($23,351.25; 0.04 frozen) / ETH 3.82280863 ($5,528.97; 0.68 frozen) / SOL 130.36983460 ($7,783.73; 30 frozen) / USDT 23,508.19 ($23,487.98; avail 18,518.39, frozen 4,989.80). Crypto exposure 61.1%, cash 39.9%."
