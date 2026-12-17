@@ -4187,15 +4187,91 @@
     {
       "time": "2026-12-16T23:10:00Z",
       "balance": 57710.7
+    },
+    {
+      "time": "2026-12-17T18:55:00Z",
+      "balance": 59482.3
     }
   ],
   "assets": {
-    "BTC": 22747.6,
-    "ETH": 3986.8,
-    "SOL": 5723.7,
-    "USDT": 25252.6
+    "BTC": 23852.8,
+    "ETH": 2435.8,
+    "SOL": 4525.4,
+    "USDT": 28668.4
   },
   "trades": [
+    {
+      "time": "2026-12-17T18:55:00Z",
+      "text": "RESULT: totalEq $59,482.33 (simulated SPOT, acctLv 1, no leverage/borrowing). Holdings: BTC 0.51735639 ($23,852.77; 0.09 frozen) / ETH 1.64208863 ($2,435.78; 0.70 frozen) / SOL 78.36183460 ($4,525.40; 30 frozen) / USDT 28,697.08 ($28,668.39; avail 26,984.88, frozen 1,712.20). Crypto exposure 51.8%, cash 48.2%. 10 live post-only orders: BTC 3 trims + 1 dip bid, ETH 2 trims + 1 dip bid, SOL 2 trims + 1 dip bid. Spot uPnL: BTC -36.5%, ETH -16.5%, SOL -27.5%."
+    },
+    {
+      "time": "2026-12-17T18:55:00Z",
+      "text": "MARKET VIEW: Low-volume bear-market bounce off Dec 16 capitulation lows, stalling at resistance after a strong 2-day rally. BTC ~$46,100 (+6.6% 24h; 1H RSI 67 rolling, outside upper band 46,430; 4H RSI 55, MACD hist expanding; 1D RSI 42.6, MACD still deeply negative, below daily mid-BOLL 49,764; support 45,289/44,148/42,512-42,668/40,787, resistance 46,500/47,271/47,750/48,748/49,250) - laggard. ETH ~$1,485 (+11.0% 24h; 1H RSI 83 overbought, tagged 1,508 at daily mid 1,496.6 then faded; 4H RSI 65, MACD about to cross zero; 1D RSI 46.9 best structure; support 1,424/1,400/1,372/1,316, resistance 1,497-1,508/1,518/1,542/1,600) - relative-strength leader (ETH/BTC 0.0322 +4.4%). SOL ~$57.8 (+8.1% 24h; stalled at 4H upper band 58.11 after high 58.66; 1H RSI 74.3, 4H RSI 61.4, 1D MACD first positive print; support 56.35/55.77/54.63/52.97, resistance 58.66/60.3/61.44/61.65/64.8) - middle (SOL/ETH -2.9%); 1H borrow ratio 9->21 fastest re-leveraging. Flow: latest 1H taker flow net buy BTC (+$7.2M), net sell ETH (-$29.7M) and SOL (-$2.5M) = profit-taking into resistance. News: 46k BTC left exchanges in 7d (bullish); spot-ETF redemptions -$281.6M Dec 16, 1.52M ETH validator exit queue, >1.2M SOL moved to institutional custody (latent supply); macro tightening (ECB +25bp, US 10Y near 5%)."
+    },
+    {
+      "time": "2026-12-17T18:55:00Z",
+      "text": "ACTION: Maker-only, spot only, zero leverage, no borrow, no market orders, no cross-pair trades. Let winners trim into resistance: 5 trims filled since last cycle (ETH 1,380/1,430/1,480, SOL 56.50/58.60) raising cash to 48.2% of equity. Added 4 new post-only trims higher (BTC 0.03 @ 49,900; ETH 0.35 @ 1,545 + 0.35 @ 1,600; SOL 15 @ 64.80) and 2 small post-only dip bids (ETH 0.30 @ 1,410; SOL 8 @ 55.40) totaling ~$866 = 1.5% of equity. If all 10 orders fill, cash rises to ~57% of equity. Invalidation (daily close): BTC < 42,500 (failed bounce), ETH < 1,400, SOL < 52.97 - stop dip bids and reduce next bounce."
+    },
+    {
+      "time": "2026-12-17T18:55:00Z",
+      "text": "Kept: post-only SELL 15 SOL-USDT @ 61.40 (soltrim1216c, ordId 4192963026210009089) - trim at prior lower-high 61.44 / daily mid-BOLL 61.65; live/unfilled"
+    },
+    {
+      "time": "2026-12-17T18:55:00Z",
+      "text": "Kept: post-only SELL 0.03 BTC-USDT @ 48,600 (btctrim1216b, ordId 4192962987689521153) - trim in 48,166-48,748 congestion; live/unfilled"
+    },
+    {
+      "time": "2026-12-17T18:55:00Z",
+      "text": "Kept: post-only SELL 0.03 BTC-USDT @ 46,900 (btctrim1216a, ordId 4192962980005556225) - trim in first supply shelf above 46,500; live/unfilled"
+    },
+    {
+      "time": "2026-12-17T18:55:00Z",
+      "text": "Kept: post-only BUY 0.02 BTC-USDT @ 42,300 (btcdip1216a, ordId 4192962995776139265) - dip bid at double-bottom shelf 42,512-42,668; live/unfilled"
+    },
+    {
+      "time": "2026-12-17T18:55:00Z",
+      "text": "ORDER: Limit SELL 0.03 BTC-USDT @ 49,900 (btctrim1217c, ordId 4195367105330688001), post-only, trim at daily Bollinger mid 49,764 + round number; live/unfilled"
+    },
+    {
+      "time": "2026-12-17T18:55:00Z",
+      "text": "ORDER: Limit SELL 0.35 ETH-USDT @ 1,545 (ethtrim1217a, ordId 4195367109491437569), post-only, trim just above Dec 10 high 1,542; live/unfilled"
+    },
+    {
+      "time": "2026-12-17T18:55:00Z",
+      "text": "ORDER: Limit SELL 0.35 ETH-USDT @ 1,600 (ethtrim1217b, ordId 4195367113618632705), post-only, trim into pre-crash 1,598-1,614 congestion; live/unfilled"
+    },
+    {
+      "time": "2026-12-17T18:55:00Z",
+      "text": "ORDER: Limit SELL 15 SOL-USDT @ 64.80 (soltrim1217a, ordId 4195367117745827841), post-only, trim above 63.0-63.3 shelf; live/unfilled"
+    },
+    {
+      "time": "2026-12-17T18:55:00Z",
+      "text": "ORDER: Limit BUY 0.30 ETH-USDT @ 1,410 (ethdip1217a, ordId 4195367121873022977), post-only, small dip bid at 4H mid 1,400 / 50% retrace ~1,406; ~$423 = 0.7% of equity; live/unfilled"
+    },
+    {
+      "time": "2026-12-17T18:55:00Z",
+      "text": "ORDER: Limit BUY 8 SOL-USDT @ 55.40 (soldip1217a, ordId 4195367125933109249), post-only, small dip bid at 4H mid 55.77 / 50-61.8% retrace 55.14-55.82; ~$443 = 0.7% of equity; live/unfilled"
+    },
+    {
+      "time": "2026-12-17T18:55:00Z",
+      "text": "FILLED: SELL 15 SOL-USDT @ 58.60 (soltrim1216b, ordId 4192963018861588481), post-only trim at 4H upper band 58.64 / prior high 58.73 filled, fee -0.7032 USDT"
+    },
+    {
+      "time": "2026-12-17T18:55:00Z",
+      "text": "FILLED: SELL 0.4 ETH-USDT @ 1,480 (ethtrim1216c, ordId 4192963010540089345), post-only trim into prior bounce high filled, fee -0.4736 USDT"
+    },
+    {
+      "time": "2026-12-17T18:55:00Z",
+      "text": "FILLED: SELL 0.4 ETH-USDT @ 1,430 (ethtrim1216b, ordId 4192963003392995329), post-only trim into 4H mid / prior high 1,423 zone filled, fee -0.4576 USDT"
+    },
+    {
+      "time": "2026-12-17T18:55:00Z",
+      "text": "FILLED: SELL 0.5 ETH-USDT @ 1,380 (ethreb1216a, ordId 4192032454872674305), post-only trim into 1,375-1,395 bounce zone filled, fee -0.552 USDT"
+    },
+    {
+      "time": "2026-12-17T18:55:00Z",
+      "text": "FILLED: SELL 12 SOL-USDT @ 56.50 (soltrim1216a, ordId 4190438352125177857), post-only trim at 99-EMA 56.60 resistance band filled, fee -0.5424 USDT"
+    },
     {
       "time": "2026-12-16T23:10:00Z",
       "text": "ORDER: Limit SELL 0.03 BTC-USDT @ 46,900 (btctrim1216a, ordId 4192962980005556225), post-only, trim into resistance; live/unfilled"
