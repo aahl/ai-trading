@@ -4199,15 +4199,31 @@
     {
       "time": "2026-12-18T05:05:00Z",
       "balance": 58360.2
+    },
+    {
+      "time": "2026-12-26T12:50:00Z",
+      "balance": 61275.1
     }
   ],
   "assets": {
-    "BTC": 23028.2,
-    "ETH": 2694.2,
-    "SOL": 4780.7,
-    "USDT": 27857.1
+    "BTC": 18517.6,
+    "ETH": 1637.3,
+    "SOL": 3613.9,
+    "USDT": 37506.4
   },
   "trades": [
+    {
+      "time": "2026-12-26T12:50:00Z",
+      "text": "RESULT: totalEq about $61,275.15 (simulated OKX spot snapshot; no leverage/borrowing). Holdings: BTC 0.37635639 ($18,517.60, available 0.37635639); ETH 1.04188863 ($1,637.29, available 1.04188863); SOL 60.35543460 ($3,613.90, available 45.35543460, frozen 15); USDT $37,543.91 ($37,506.36, available $32,946.91, frozen $4,597). 10 live orders remain (9 low-price buys and 1 SOL sell 15 @ $64.8). No new order, cancellation, or fill this cycle."
+    },
+    {
+      "time": "2026-12-26T12:50:00Z",
+      "text": "MARKET VIEW: BTC $49,275 (1H RSI 37.3, MACD negative; daily recovering): hold, do not chase; confirmation above $49,400, risk below $48,700. ETH $1,573 (1H RSI 38.8, MACD weak; daily strongest): hold, consider only a confirmed dip $1,553-$1,570 or breakout above $1,595; risk below $1,550. SOL $59.96 (1H RSI 26.8, oversold without reversal): hold/observe, no dip-buy; confirmation above $60.5, risk below $59.3. News/risks: exchange inflows from long-term BTC holders, ETF losses, recent liquidations, and an abnormal Paribu wallet transfer."
+    },
+    {
+      "time": "2026-12-26T12:50:00Z",
+      "text": "ACTION: No trade. Executor verified spot mode and no leverage/borrowing, but could not reliably confirm the live 1H close and volume triggers or independently prove the API was the simulated environment. Existing 10 live post-only orders were preserved; no market orders or leverage used."
+    },
     {
       "time": "2026-12-18T05:05:00Z",
       "text": "RESULT: totalEq $58,360.24 (simulated OKX SPOT, acctLv 1, no leverage/borrowing, maker-only). Holdings: BTC 0.51735639 ($23,028.21, frozen 0.141 in 6 trim sells) / ETH 1.89188863 ($2,694.20, frozen 0.85 in 3 trim sells) / SOL 86.35543460 ($4,780.72, frozen 41 in 4 trim sells) / USDT 27,895.88 ($27,857.11; avail 23,298.88, frozen 4,597.00 in bids). Crypto exposure $30,503.13 = 52.3% of totalEq; cash 47.7% (dry powder ~$23.3k avail). Spot uPnL: ETH -17.7%, SOL -28.4%, BTC -38.5%. 22 live post-only orders (14 sells, 8 buys)."
