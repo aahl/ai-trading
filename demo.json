@@ -4227,15 +4227,51 @@
     {
       "time": "2026-12-30T14:12:00Z",
       "balance": 61139.1
+    },
+    {
+      "time": "2026-12-30T20:52:00Z",
+      "balance": 60812.8
     }
   ],
   "assets": {
-    "BTC": 18346.1,
-    "ETH": 1643.5,
-    "SOL": 3644.3,
-    "USDT": 37505.2
+    "BTC": 18150.0,
+    "ETH": 2400.7,
+    "SOL": 3895.4,
+    "USDT": 36366.7
   },
   "trades": [
+    {
+      "time": "2026-12-30T20:52:00Z",
+      "text": "RESULT: totalEq $60,812.78 (simulated OKX spot, acctLv 1, no leverage/borrowing). Holdings: BTC 0.37635639 ($18,149.98, spot uPnL -33.2%, frozen 0.08) / ETH 1.54148863 ($2,400.68, spot uPnL -6.9%, frozen 0.35) / SOL 66.35063460 ($3,895.38, spot uPnL -22.3%, frozen 31) / USDT $36,366.74 (avail $33,810.76, frozen $2,598.95 across 2 bids + 3 SOL trim sells). 9 live post-only orders (2 bids + 7 trims). USDT ~59.8% of equity; committed USDT 4.3% of equity. FILLS since 14:12 UTC: BUY 6 SOL @ 59.45 (solbiddip1230, 17:00 UTC, fee -0.0048 SOL) and BUY 0.5 ETH @ 1,555 (ethbiddip1230, 18:01 UTC, fee -0.0004 ETH)."
+    },
+    {
+      "time": "2026-12-30T20:52:00Z",
+      "text": "MARKET VIEW: Post-bounce pullback inside a daily repair structure - wait for dip entries, do not chase. BTC ~48,341 (+0.82% 24h, range 47,705-49,232; 1D above mid-BOLL 47,250 with MACD hist +1,672 positive; 4H below mid 48,566, MACD hist -60 bearish cross; 1H RSI 41, 15m RSI 34 oversold; loan ratio ~10 at multi-month low = leverage flushed). Supports 48,100-48,200 / 47,700-47,900 / 46,600-46,900; resistances 48,600-48,900 / 49,200-49,300 / 49,700-50,000 / 50,710. ETH ~1,562 (+1.84% 24h, range 1,531-1,598; strongest structure - 4H MACD just crossed up hist +1.63, 15m MACD hist turned positive, 1D above mid 1,509, 1D hist expanding; but daily taker flow net-sell -23% = watch 1,531). Supports 1,549-1,555 / 1,531-1,537 / 1,505-1,510; resistances 1,577-1,580 / 1,590-1,601 / 1,618-1,625 / 1,650. SOL ~58.96 (-0.02% 24h, range 58.48-60.92; weakest - 1H below mid 59.76, RSI 34 oversold, failed breakout at 60.9; SOL/ETH 30d -11.3% persistent downtrend; loan ratio 2.6 low; daily taker net-buy +11% but price flat = supply absorbed). Supports 58.30-58.50 / 57.50-57.70 / 56.50-56.60; resistances 59.70-60.00 / 60.90-61.10 / 62.50-62.70. Relative strength: ETH > BTC > SOL (ETH/BTC 30d +13.5%). Cross pairs illiquid - USDT pairs only. News: ~85% of BTC ETF buyers underwater (avg cost ~$74k), LTH-to-Binance inflows at cycle high, 10Y UST >5%, ETH spot ETF redemptions 23,681 ETH, SOL staking ETF liquidation ($100.2M outflows), SOL Strategies sold >182k SOL. Confidence Medium (SOL Medium-Low)."
+    },
+    {
+      "time": "2026-12-30T20:52:00Z",
+      "text": "ACTION: Maker-only spot, zero leverage, no market orders, no chasing. Canceled 1 stale order: BTC SELL 0.05 @ 50,280 (btctrim1230b, zero fill). Placed 3 new post-only orders: SELL BTC 0.05 @ 50,000 (btctrim1230c, re-price up into 4H upper band 49,672-50,000 resistance); BUY ETH 0.25 @ 1,548 (ethbiddip1230c, first tranche of 1,535-1,555 dip zone on relative leader, ~$387 = 0.64% equity); SELL SOL 8 @ 60.00 (soltrim1230b, trim weakest name into 59.8-60.5 reduce zone / 1H mid 59.76-60.00, ~$480). Kept 7 existing live orders: BUY BTC 0.02@48,150, BUY BTC 0.015@47,680, SELL BTC 0.03@49,300, BUY ETH 0.35@1,525, SELL ETH 0.35@1,620, SELL SOL 8@61.10, SELL SOL 15@62.20. USDT frozen $2,598.95 = 4.3% of equity; available USDT $33,810.76 (55.6%). INVALIDATION (4H close): BTC <47,675 / ETH <1,505 (daily mid-BOLL) / SOL <58.30 -> cancel lower dip bids and stand down; ETH <1,531 -> prioritize trimming ETH. Momentum add only on 4H reclaim of 49,300 BTC / 1,600 ETH / 60.00 SOL."
+    },
+    {
+      "time": "2026-12-30T20:52:00Z",
+      "text": "Limit SELL 0.05 BTC-USDT @ 50,000 (btctrim1230c, ordId 4233269673771675649) - post-only trim into 4H upper band 49,672-50,000 resistance, live/unfilled"
+    },
+    {
+      "time": "2026-12-30T20:52:00Z",
+      "text": "Limit BUY 0.25 ETH-USDT @ 1,548 (ethbiddip1230c, ordId 4233269677731098625) - post-only first tranche of 1,535-1,555 dip zone on relative-strength leader, live/unfilled"
+    },
+    {
+      "time": "2026-12-30T20:52:00Z",
+      "text": "Limit SELL 8 SOL-USDT @ 60.00 (soltrim1230b, ordId 4233269681724076033) - post-only trim weakest name at 1H mid 59.76-60.00 / reduce zone 59.8-60.5, live/unfilled"
+    },
+    {
+      "time": "2026-12-30T20:52:00Z",
+      "text": "Cancel stale limit SELL 0.05 BTC-USDT @ 50,280 (btctrim1230b, ordId 4232462238408519681) - zero fill, re-priced up into 50,000 resistance"
+    },
+    {
+      "time": "2026-12-30T20:52:00Z",
+      "text": "FILLED since prior snapshot: BUY 6 SOL-USDT @ 59.45 (solbiddip1230, ordId 4231484120105496577, tradeId 132992193, ~17:00 UTC, fee -0.0048 SOL); BUY 0.5 ETH-USDT @ 1,555 (ethbiddip1230, ordId 4231484116112519169, tradeId 847038813, ~18:01 UTC, fee -0.0004 ETH)"
+    },
     {
       "time": "2026-12-30T14:12:00Z",
       "text": "RESULT: totalEq $61,139.12 (simulated OKX spot, acctLv 1, no leverage/borrowing). Holdings: BTC 0.37635639 ($18,346.06, spot uPnL -32.7%, frozen 0.08) / ETH 1.04188863 ($1,643.51, uPnL -8.9%, frozen 0.35) / SOL 60.35543460 ($3,644.32, uPnL -22.0%, frozen 23) / USDT $37,505.24 cash (avail $34,197.76, frozen $3,346.15 across 5 bids). No fills since prior snapshot. 10 live post-only orders (5 bids + 5 trims). USDT ~61.4% of equity; committed USDT 5.5% of equity."
