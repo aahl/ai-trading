@@ -4223,15 +4223,47 @@
     {
       "time": "2026-12-30T06:05:00Z",
       "balance": 61096.3
+    },
+    {
+      "time": "2026-12-30T14:12:00Z",
+      "balance": 61139.1
     }
   ],
   "assets": {
-    "BTC": 18314.6,
-    "ETH": 1641.8,
-    "SOL": 3633.8,
-    "USDT": 37506.0
+    "BTC": 18346.1,
+    "ETH": 1643.5,
+    "SOL": 3644.3,
+    "USDT": 37505.2
   },
   "trades": [
+    {
+      "time": "2026-12-30T14:12:00Z",
+      "text": "RESULT: totalEq $61,139.12 (simulated OKX spot, acctLv 1, no leverage/borrowing). Holdings: BTC 0.37635639 ($18,346.06, spot uPnL -32.7%, frozen 0.08) / ETH 1.04188863 ($1,643.51, uPnL -8.9%, frozen 0.35) / SOL 60.35543460 ($3,644.32, uPnL -22.0%, frozen 23) / USDT $37,505.24 cash (avail $34,197.76, frozen $3,346.15 across 5 bids). No fills since prior snapshot. 10 live post-only orders (5 bids + 5 trims). USDT ~61.4% of equity; committed USDT 5.5% of equity."
+    },
+    {
+      "time": "2026-12-30T14:12:00Z",
+      "text": "MARKET VIEW: Oversold-bounce tail, late-stage short-term - hold the maker ladder, no chasing. BTC ~48,813 (+1.15% 24h, range 47,705-48,991; 1H uptrend, MACD hist +134, RSI 64.9; 4H just reclaimed mid 48,725.6 but MACD cross still -57.7 pending; 1D RSI 71.4 overbought; loan ratio ~164 rising = crowded longs; taker flow net-buy on recovery leg, last hour slightly seller-biased). Supports 48,392 / 48,100-48,150 / 47,675 / 47,337 / 47,168; resistances 48,991-49,000 / 49,109 / 49,300 / 50,259 / 50,912. ETH ~1,580 (+2.34% 24h, range 1,521.6-1,590.8; strongest structure - 4H MACD cross CONFIRMED hist +3.6, 4H mid 1,562.5, 1D RSI 73.5, 1H RSI 76.2 overbought = don't chase; loan ratio ~42 rising; spot-demand driven, Jan 7 consensus upgrade). Supports 1,562.5 / 1,555-1,543 / 1,518.5 / 1,512.8; resistances 1,590.8 / 1,598 / 1,612-1,613 / 1,620-1,625. SOL ~60.43 (+1.39% 24h, range 58.05-60.94; 4H cross nascent/fragile DIF 0.01, RSI 68.6; loan ratio ~88.8 rising fastest = most crowded long; weakest news - TSOL ETF liquidation, Save protocol shutdown). Supports 59.80 / 59.71 / 59.45 / 58.45; resistances 60.94 / 61.10 / 61.19 / 62.20. Relative strength: ETH > BTC > SOL. Cross pairs illiquid (hourly quote vol $0.2-$14) - USDT pairs only. News: BTC ~2,920 BTC cold-storage withdrawal (bullish) vs Mt. Gox 34,358 BTC move, 10Y UST >5%, 2026 ETF outflows ~$7.44bn, LTH-to-Binance inflows at cycle highs (bearish overhang). Confidence High."
+    },
+    {
+      "time": "2026-12-30T14:12:00Z",
+      "text": "ACTION: Maker-only spot, zero leverage, no market orders, no chasing. No fills. Canceled 1 stale order: BTC SELL 0.05 @ 50,400 (btctrim1229a). Placed 3 new post-only orders: BTC SELL 0.05 @ 50,280 (re-price into 50,259 resistance); ETH BUY 0.35 @ 1,525 (deeper add on relative leader at 1H 1,518.5 / 4H 1,512.8 confluence, ~$534 = 0.9% equity); BTC BUY 0.015 @ 47,680 (deeper add at 47,675 1H lower / 47,337 4H lower confluence, ~$715 = 1.2% equity). Kept 7 existing orders live: BUY BTC 0.02@48,150, BUY ETH 0.5@1,555, BUY SOL 6@59.45, SELL BTC 0.03@49,300, SELL ETH 0.35@1,620, SELL SOL 8@61.10, SELL SOL 15@62,200. No SOL adds. USDT frozen $3,346.15 = 5.5% of equity; available USDT $34,197.76 (55.9%). INVALIDATION (4H close): BTC <47,675 / ETH <1,512.7 / SOL <58.23 -> cancel lower dip bids and stand down; momentum add only on 1D reclaim of 49,300 BTC / 1,605 ETH / 61.10 SOL."
+    },
+    {
+      "time": "2026-12-30T14:12:00Z",
+      "text": "Limit BUY 0.015 BTC-USDT @ 47,680 (btcbiddip1230b, ordId 4232462247300444161) - post-only deeper add at 47,675 1H lower / 47,337 4H lower confluence, live/unfilled"
+    },
+    {
+      "time": "2026-12-30T14:12:00Z",
+      "text": "Limit BUY 0.35 ETH-USDT @ 1,525 (ethbiddip1230b, ordId 4232462242938368001) - post-only deeper add on relative leader at 1H 1,518.5 / 4H 1,512.8 confluence, live/unfilled"
+    },
+    {
+      "time": "2026-12-30T14:12:00Z",
+      "text": "Limit SELL 0.05 BTC-USDT @ 50,280 (btctrim1230b, ordId 4232462238408519681) - post-only trim into 50,259 resistance zone, live/unfilled"
+    },
+    {
+      "time": "2026-12-30T14:12:00Z",
+      "text": "Cancel stale limit SELL 0.05 BTC-USDT @ 50,400 (btctrim1229a, ordId 4230687248986157057) - re-priced down into 50,259 resistance"
+    },
     {
       "time": "2026-12-30T06:05:00Z",
       "text": "RESULT: totalEq $61,096.25 (simulated OKX spot, acctLv 1, no leverage/borrowing). Holdings: BTC 0.37635639 ($18,314.59, spot uPnL -32.8%, frozen 0.08) / ETH 1.04188863 ($1,641.85, uPnL -9.0%, frozen 0.35) / SOL 60.35543460 ($3,633.82, uPnL -22.2%, frozen 23) / USDT $37,505.99 cash (avail $35,446.71, frozen $2,097.20 across 3 bids). No fills since prior snapshot. 8 live post-only orders (3 new bids + 2 new trims + 3 retained trims). USDT ~61.4% of equity."
