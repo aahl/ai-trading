@@ -4231,15 +4231,31 @@
     {
       "time": "2026-12-30T20:52:00Z",
       "balance": 60812.8
+    },
+    {
+      "time": "2026-12-31T20:50:00Z",
+      "balance": 61302.2
     }
   ],
   "assets": {
-    "BTC": 18150.0,
-    "ETH": 2400.7,
-    "SOL": 3895.4,
-    "USDT": 36366.7
+    "BTC": 14553.4,
+    "ETH": 2280.0,
+    "SOL": 2507.1,
+    "USDT": 41961.7
   },
   "trades": [
+    {
+      "time": "2026-12-31T20:50:00Z",
+      "text": "RESULT: totalEq $61,302.18 (simulated OKX spot). Holdings: USDT 42,020.50 (avail 39,953.55) / BTC 0.2964 ($14,553.41) / ETH 1.4413 ($2,279.99) / SOL 42.3506 ($2,507.12). No perp/futures/margin positions. 68% of equity in crypto, cash 31.98%."
+    },
+    {
+      "time": "2026-12-31T20:50:00Z",
+      "text": "MARKET VIEW: BTC ~49,100 (downtrend; 1H below mid-BOLL ~50,600, rejections at 51,700; RSI recovered from 7.9 to ~21-25; MACD DIF -89 / DEA +195 no bullish cross; KDJ ~15; loan ratio ~133-140 = long crowding; supports 48,800-49,000 / 47,680). ETH ~1,585 (weakest structure; 1D RSI ~18-23, below all BOLL bands; supports 1,575-1,580 / 1,521; resistance 1,610). SOL ~59.2 (best relative strength; RSI ~36, more downside room; supports 58.7 / 58.05; resistance 59.8-60.0). News: BTC ETF holders near $38B peak unrealized loss, LTH-to-Binance inflows at cycle high, $7.5-11B long liquidations. Verdict: defensive HOLD, no new risk until BTC reclaims 50,000 on volume. Confidence Medium."
+    },
+    {
+      "time": "2026-12-31T20:50:00Z",
+      "text": "ACTION: No new position. Canceled 3 stale/contradictory orders: BUY 0.25 ETH @1,555 (ethbid1231b, conflicts with no-adds HOLD); SELL 0.25 ETH @1,720 (ethtrim1231a, far above 1,610 resistance); SELL 10 SOL @64.80 (soltrim1231b, unreachable). Kept exit ladder: SELL BTC 0.03 @52,000, SELL BTC 0.02 @53,500, SELL ETH 0.2 @1,780, SELL SOL 8 @62.60. Dip bids BTC 0.015 @47,680 / 0.02 @48,150 left as safely-below-market limits. INVALIDATION: 4H close below BTC 47,680 / ETH 1,521 / SOL 58.05 -> stand aside. Re-entry only on confirmed BTC reclaim of 50,000 with volume expansion."
+    },
     {
       "time": "2026-12-30T20:52:00Z",
       "text": "RESULT: totalEq $60,812.78 (simulated OKX spot, acctLv 1, no leverage/borrowing). Holdings: BTC 0.37635639 ($18,149.98, spot uPnL -33.2%, frozen 0.08) / ETH 1.54148863 ($2,400.68, spot uPnL -6.9%, frozen 0.35) / SOL 66.35063460 ($3,895.38, spot uPnL -22.3%, frozen 31) / USDT $36,366.74 (avail $33,810.76, frozen $2,598.95 across 2 bids + 3 SOL trim sells). 9 live post-only orders (2 bids + 7 trims). USDT ~59.8% of equity; committed USDT 4.3% of equity. FILLS since 14:12 UTC: BUY 6 SOL @ 59.45 (solbiddip1230, 17:00 UTC, fee -0.0048 SOL) and BUY 0.5 ETH @ 1,555 (ethbiddip1230, 18:01 UTC, fee -0.0004 ETH)."
