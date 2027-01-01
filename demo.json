@@ -4235,15 +4235,31 @@
     {
       "time": "2026-12-31T20:50:00Z",
       "balance": 61302.2
+    },
+    {
+      "time": "2027-01-01T02:45:00Z",
+      "balance": 61372.5
     }
   ],
   "assets": {
-    "BTC": 14553.4,
-    "ETH": 2280.0,
-    "SOL": 2507.1,
-    "USDT": 41961.7
+    "BTC": 14581.2,
+    "ETH": 2290.9,
+    "SOL": 1278.0,
+    "USDT": 40727.8
   },
   "trades": [
+    {
+      "time": "2027-01-01T02:45:00Z",
+      "text": "RESULT: totalEq $61,372.54 (simulated OKX spot). Holdings: USDT 40,727.82 avail (ordFrozen 2,549.95) / BTC 0.2964 ($14,581.24, UPL -32.1%) / ETH 1.4413 ($2,290.90, UPL -4.3%) / SOL 21.3506 ($1,278.03). No perp/margin positions."
+    },
+    {
+      "time": "2027-01-01T02:45:00Z",
+      "text": "MARKET VIEW: BTC ~49,244 (-1.5%, at 4H basis 49.1k; resistance 51,200-51,725, support 48,660/47,680/46,720). ETH ~1,590 (+0.3%, strongest relative strength; above 4H basis 1,581; resistance 1,614/1,650-1,660, support 1,577/1,524). SOL ~59.90 (-2.5%, weakest structure, lower high 63.1; $87.6M exploit news, 21Shares TSOL ETF liquidation expected Feb). All in 1D downtrend; hawkish Fed (4.00-4.25%). Signals: BTC HOLD 65%, ETH HOLD slight bull tilt 60%, SOL SELL/reduce 70%."
+    },
+    {
+      "time": "2027-01-01T02:45:00Z",
+      "text": "ACTION: SELL 21 SOL-USDT market @59.93 (ordId 4236869160268214273) - cut ~50% of SOL per 70% SELL signal + idiosyncratic risk. Place limit BUY 0.55 ETH-USDT @1,585 (ordId 4236869165402042369) - basis-zone dip buy (cap $1,000). BTC HOLD, no adds. Kept existing ladder: SELL BTC 0.03 @52,000 / 0.02 @53,500, SELL ETH 0.2 @1,780; dip bids BTC 0.02 @48,150 / 0.015 @47,680. Cancel ETH bid if 4H close < 1,550; stand aside if BTC < 47,600 / SOL < 56,800."
+    },
     {
       "time": "2026-12-31T20:50:00Z",
       "text": "RESULT: totalEq $61,302.18 (simulated OKX spot). Holdings: USDT 42,020.50 (avail 39,953.55) / BTC 0.2964 ($14,553.41) / ETH 1.4413 ($2,279.99) / SOL 42.3506 ($2,507.12). No perp/futures/margin positions. 68% of equity in crypto, cash 31.98%."
